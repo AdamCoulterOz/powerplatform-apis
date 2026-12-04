@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Entitlement Insight - Get Tenant Users - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/entitlement-insight/get-tenant-users
-uid: api.powerplatform.com.power-platform.licensing.entitlementinsight.gettenantusers
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: "Get tenant user entitlement snapshots (deprecated). Gets tenant users' entitlement snapshots for the specified entitlement. This operation is deprecated. "
-locale: en-us
-document_id: e399a84f-7281-0b1a-ba5a-f5a238491650
-document_version_independent_id: 63157621-3add-8562-d25f-264561667252
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Entitlement-Insight/Get-Tenant-Users.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/entitlement-insight/get-tenant-users
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Entitlement-Insight/Get-Tenant-Users.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/entitlement-insight/get-tenant-users
 platformId: caee2c4b-9e71-5985-b1a1-00a44bfaba6d
 ---
 

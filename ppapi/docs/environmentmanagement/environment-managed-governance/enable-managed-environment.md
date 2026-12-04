@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Environment Managed Governance - Enable Managed Environment - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-managed-governance/enable-managed-environment
-uid: api.powerplatform.com.power-platform.environmentmanagement.environmentmanagedgovernance.enablemanagedenvironment
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Enables managed governance for the specified environment. '
-locale: en-us
-document_id: a6f7a8a1-4e55-1d10-27da-f39be8071257
-document_version_independent_id: fa215a9e-4b1e-bde9-7da6-db5e2bf19a0c
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Environment-Managed-Governance/Enable-Managed-Environment.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/environmentmanagement/environment-managed-governance/enable-managed-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/environmentmanagement/Environment-Managed-Governance/Enable-Managed-Environment.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-managed-governance/enable-managed-environment
 platformId: cb34ee60-2ab2-ba26-23a4-59c44da53c37
 ---
 

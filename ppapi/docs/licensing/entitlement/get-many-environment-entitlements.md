@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Entitlement - Get Many Environment Entitlements - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/entitlement/get-many-environment-entitlements
-uid: api.powerplatform.com.power-platform.licensing.entitlement.getmanyenvironmententitlements
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get the entitlements for the tenant by environment. '
-locale: en-us
-document_id: 229ef8ac-4955-9283-24da-abfa8738309f
-document_version_independent_id: d75c4705-2cee-9e54-9f66-9e9eb24e59b2
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Entitlement/Get-Many-Environment-Entitlements.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/entitlement/get-many-environment-entitlements
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Entitlement/Get-Many-Environment-Entitlements.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/entitlement/get-many-environment-entitlements
 platformId: 76e78492-8ed4-6e2d-fd0f-f522485258b4
 ---
 

@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Websites - Upload Certificate - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/upload-certificate
-uid: api.powerplatform.com.power-platform.powerpages.websites.uploadcertificate
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: Upload a certificate for a website. Validates and uploads an SSL or managed certificate for the specified website.
-locale: en-us
-document_id: 0f18d3c6-49c1-c3e9-399b-ac19dbfef20d
-document_version_independent_id: c2e1da7b-6e89-ad44-54c9-5d83ace95241
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerpages/Websites/Upload-Certificate.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/powerpages/websites/upload-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/powerpages/Websites/Upload-Certificate.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/upload-certificate
 platformId: 142ebbc3-9602-bde7-d8ab-44e44acd9e36
 ---
 

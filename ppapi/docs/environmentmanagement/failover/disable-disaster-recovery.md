@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Failover - Disable Disaster Recovery - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/failover/disable-disaster-recovery
-uid: api.powerplatform.com.power-platform.environmentmanagement.failover.disabledisasterrecovery
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Disables disaster recovery on the specified environment. '
-locale: en-us
-document_id: e1245a98-7521-2be8-4079-4476b4d1d998
-document_version_independent_id: bacedfe0-acf2-a152-4950-bbe43bf42b7e
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Failover/Disable-Disaster-Recovery.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/environmentmanagement/failover/disable-disaster-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/environmentmanagement/Failover/Disable-Disaster-Recovery.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/failover/disable-disaster-recovery
 platformId: fd7f48de-6b93-1f92-01ae-414609a16b4f
 ---
 

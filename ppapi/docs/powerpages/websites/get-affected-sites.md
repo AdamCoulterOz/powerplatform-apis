@@ -1,38 +1,7 @@
 ---
-layout: Reference
 title: Websites - Get Affected Sites - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/get-affected-sites
-uid: api.powerplatform.com.power-platform.powerpages.websites.getaffectedsites
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: Lists the websites affected by an exception scenario for a tenant. Lists the websites in the tenant affected by an exception scenario, with each site's existing
-locale: en-us
-document_id: cf527c6c-d899-ff1a-7ac4-a9c1d9aa13b1
-document_version_independent_id: aecfe78d-27db-5148-60e3-81b425ebfa00
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerpages/Websites/Get-Affected-Sites.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/powerpages/websites/get-affected-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/powerpages/Websites/Get-Affected-Sites.yml
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/get-affected-sites
 platformId: 77d2f1b6-1ece-8bc9-5833-8905474e6f2a
 ---
 

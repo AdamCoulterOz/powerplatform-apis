@@ -1,38 +1,7 @@
 ---
-layout: Reference
 title: Websites - Get Exceptions - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/get-exceptions
-uid: api.powerplatform.com.power-platform.powerpages.websites.getexceptions
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: "Lists the admin exceptions for a tenant. Lists the tenant's exception state rows (optionally filtered by exception type) with the derived lifecycle status. "
-locale: en-us
-document_id: 1e7314f9-649c-af82-0e12-ec49fa7a26c8
-document_version_independent_id: ed75da75-2d63-c7aa-477f-0febfc6d9ad5
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerpages/Websites/Get-Exceptions.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/powerpages/websites/get-exceptions
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/powerpages/Websites/Get-Exceptions.yml
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/get-exceptions
 platformId: 0ec08f57-b886-c3c2-c05b-6472637d385d
 ---
 

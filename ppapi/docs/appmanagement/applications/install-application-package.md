@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Applications - Install Application Package - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/appmanagement/applications/install-application-package
-uid: api.powerplatform.com.power-platform.appmanagement.applications.installapplicationpackage
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Start the installation of an application package in the target environment. Installs an app package by unique name into a target environment. '
-locale: en-us
-document_id: 56eadfc0-4b42-fbf8-b16b-74ba1e9bd3e9
-document_version_independent_id: acf35d02-85f6-80f6-5ac2-0c7510368cb8
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/appmanagement/Applications/Install-Application-Package.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/appmanagement/applications/install-application-package
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/appmanagement/Applications/Install-Application-Package.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/appmanagement/applications/install-application-package
 platformId: 21993001-cff0-7b68-e732-921d7eb3b34e
 ---
 

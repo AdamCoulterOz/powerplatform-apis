@@ -1,44 +1,7 @@
 ---
-layout: Reference
 title: Dsr Compliance - Get Conversation Transcripts For Dsr - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/workflowsagent/dsr-compliance/get-conversation-transcripts-for-dsr
-uid: api.powerplatform.com.power-platform.workflowsagent.dsrcompliance.getconversationtranscriptsfordsr
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Get conversation transcripts for DSR export. Returns conversation transcripts for DSR compliance export. '
-locale: en-us
-document_id: 22241b46-1640-8bb0-81c7-10d400b4ceb5
-document_version_independent_id: b812874f-004b-1dca-142c-3567ec50e011
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/workflowsagent/Dsr-Compliance/Get-Conversation-Transcripts-For-Dsr.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/workflowsagent/dsr-compliance/get-conversation-transcripts-for-dsr
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/workflowsagent/Dsr-Compliance/Get-Conversation-Transcripts-For-Dsr.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/workflowsagent/dsr-compliance/get-conversation-transcripts-for-dsr
 platformId: 0bd609f2-3610-ee84-cddc-0aef83155bbb
 ---
 

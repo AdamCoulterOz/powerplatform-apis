@@ -1,38 +1,7 @@
 ---
-layout: Reference
 title: Websites - Grant Exception - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/grant-exception
-uid: api.powerplatform.com.power-platform.powerpages.websites.grantexception
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: Grants an admin exception for one or more Power Pages websites in a tenant. Grants a break-glass admin exception (one-time per website and exception type) acros
-locale: en-us
-document_id: 3ff4778e-42dc-67a1-2af5-0977608cd006
-document_version_independent_id: 940e73e4-054c-6ada-d47c-efeb41b6de02
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerpages/Websites/Grant-Exception.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/powerpages/websites/grant-exception
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/powerpages/Websites/Grant-Exception.yml
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/grant-exception
 platformId: 42bfaecc-dbbd-148b-d0c8-6776d42b7bac
 ---
 

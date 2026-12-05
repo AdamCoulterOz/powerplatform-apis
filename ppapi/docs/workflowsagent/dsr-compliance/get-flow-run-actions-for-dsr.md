@@ -1,44 +1,7 @@
 ---
-layout: Reference
 title: Dsr Compliance - Get Flow Run Actions For Dsr - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/workflowsagent/dsr-compliance/get-flow-run-actions-for-dsr
-uid: api.powerplatform.com.power-platform.workflowsagent.dsrcompliance.getflowrunactionsfordsr
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get flow run actions for DSR export. Returns the action history for a specific flow run. '
-locale: en-us
-document_id: e3e49cde-982b-d16f-1509-f19c945ab5a7
-document_version_independent_id: 9ca39c4b-8893-1592-0079-3a178774faf2
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/workflowsagent/Dsr-Compliance/Get-Flow-Run-Actions-For-Dsr.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/workflowsagent/dsr-compliance/get-flow-run-actions-for-dsr
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/workflowsagent/Dsr-Compliance/Get-Flow-Run-Actions-For-Dsr.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/workflowsagent/dsr-compliance/get-flow-run-actions-for-dsr
 platformId: 8081f637-f968-e3bd-d951-c1ab8ce1d0ae
 ---
 

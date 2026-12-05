@@ -1,7 +1,44 @@
 ---
+layout: Reference
 title: Copilot Settings - Get Copilot Setting - REST API (Power Platform API) | Microsoft Learn
-description: Get a Copilot governance setting. Gets a setting and its metadata for an environment in the tenant. Requires the Copilot Governance settings read permission and
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotgovernance/copilot-settings/get-copilot-setting
+uid: api.powerplatform.com.power-platform.copilotgovernance.copilotsettings.getcopilotsetting
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: Get a Copilot governance setting. Gets a setting and its metadata for an environment in the tenant. Requires the Copilot Governance settings read permission and
+locale: en-us
+document_id: b8f3338b-deb0-0a11-b3d7-46c5bb9ef7ad
+document_version_independent_id: 226689cd-5d83-325d-359e-f753eafed049
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/copilotgovernance/Copilot-Settings/Get-Copilot-Setting.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/copilotgovernance/copilot-settings/get-copilot-setting
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/copilotgovernance/Copilot-Settings/Get-Copilot-Setting.yml
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: 6e209884-3762-7b6e-d20c-8c9b5bece02a
 ---
 

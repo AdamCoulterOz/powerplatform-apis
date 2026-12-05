@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Currency Allocation - Patch Currency Allocation By Environment - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/currency-allocation/patch-currency-allocation-by-environment
-uid: api.powerplatform.com.power-platform.licensing.currencyallocation.patchcurrencyallocationbyenvironment
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Allocate and deallocate the currencies for the environment. '
-locale: en-us
-document_id: 02f391e9-e43b-c232-56b0-f0b08a012da4
-document_version_independent_id: 509b50e0-3ff9-7315-eb2b-5f334519dd49
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Currency-Allocation/Patch-Currency-Allocation-By-Environment.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/currency-allocation/patch-currency-allocation-by-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Currency-Allocation/Patch-Currency-Allocation-By-Environment.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/currency-allocation/patch-currency-allocation-by-environment
 platformId: 4391d83a-18d3-7c7b-af81-e86d48cfc5f0
 ---
 

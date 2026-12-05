@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Licensing Reports - Download Licensing Report File - REST API (Power Platform API) | Microsoft Learn
-description: Download Licensing Report File. Downloads a generated licensing report as a gzip-compressed CSV file. Use the file name returned by a report operation with a Su
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotstudio/licensing-reports/download-licensing-report-file
+uid: api.powerplatform.com.power-platform.copilotstudio.licensingreports.downloadlicensingreportfile
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: Download Licensing Report File. Downloads a generated licensing report as a gzip-compressed CSV file. Use the file name returned by a report operation with a Su
+locale: en-us
+document_id: ede3b6fc-c272-0031-0c02-020ff4b68421
+document_version_independent_id: e3acb8ed-13d5-bbcb-6d8f-023fcdb13822
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/copilotstudio/Licensing-Reports/Download-Licensing-Report-File.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/copilotstudio/licensing-reports/download-licensing-report-file
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/copilotstudio/Licensing-Reports/Download-Licensing-Report-File.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: 6a6486b6-b35c-748b-99c3-552efc41a304
 ---
 

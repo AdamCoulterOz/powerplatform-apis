@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Rule Based Policies - Create Enviornment Group Rule Based Assignment - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-based-policies/create-enviornment-group-rule-based-assignment
-uid: api.powerplatform.com.power-platform.governance.rulebasedpolicies.createenviornmentgrouprulebasedassignment
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Create an environment group rule-based assignment. Creates a rule-based policy assignment for an environment group. '
-locale: en-us
-document_id: f50ff98d-43be-3293-e045-6d94f4dacd05
-document_version_independent_id: ee5d9c71-9dff-3a18-da07-9db011d46acf
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/governance/Rule-Based-Policies/Create-Enviornment-Group-Rule-Based-Assignment.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/governance/rule-based-policies/create-enviornment-group-rule-based-assignment
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/governance/Rule-Based-Policies/Create-Enviornment-Group-Rule-Based-Assignment.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-based-policies/create-enviornment-group-rule-based-assignment
 platformId: a7c73c7c-3c5b-0b0c-fbf0-fa781924dd93
 ---
 

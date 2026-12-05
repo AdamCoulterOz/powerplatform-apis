@@ -1,44 +1,7 @@
 ---
-layout: Reference
 title: Copilot Settings - Fetch Copilot Settings Summary - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotgovernance/copilot-settings/fetch-copilot-settings-summary
-uid: api.powerplatform.com.power-platform.copilotgovernance.copilotsettings.fetchcopilotsettingssummary
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: Fetch a tenant's Copilot governance settings summary. Retrieves a summary of settings across environments in the tenant, including the percentage of environment
-locale: en-us
-document_id: acceb581-0a5d-611a-46d1-6706385852ad
-document_version_independent_id: 4614249a-8135-6f7f-1f3d-078001f90baa
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/copilotgovernance/Copilot-Settings/Fetch-Copilot-Settings-Summary.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/copilotgovernance/copilot-settings/fetch-copilot-settings-summary
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/copilotgovernance/Copilot-Settings/Fetch-Copilot-Settings-Summary.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotgovernance/copilot-settings/fetch-copilot-settings-summary
 platformId: 53e7999c-bec8-8383-ecb2-0ede3951c1af
 ---
 

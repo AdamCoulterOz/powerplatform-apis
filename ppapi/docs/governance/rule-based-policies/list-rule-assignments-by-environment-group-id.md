@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Rule Based Policies - List Rule Assignments By Environment Group Id - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-based-policies/list-rule-assignments-by-environment-group-id
-uid: api.powerplatform.com.power-platform.governance.rulebasedpolicies.listruleassignmentsbyenvironmentgroupid
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'List rule-based policy assignments for a specific environment group. Lists rule assignments for an environment group. '
-locale: en-us
-document_id: 6ba5d040-6e7c-6691-363c-970c14875df5
-document_version_independent_id: 4ad099d4-34fc-3a4b-56f1-e48e9d4d9d4e
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/governance/Rule-Based-Policies/List-Rule-Assignments-By-Environment-Group-Id.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/governance/rule-based-policies/list-rule-assignments-by-environment-group-id
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/governance/Rule-Based-Policies/List-Rule-Assignments-By-Environment-Group-Id.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-based-policies/list-rule-assignments-by-environment-group-id
 platformId: 4f8c1a5c-e463-2c2c-04b2-154effac056f
 ---
 

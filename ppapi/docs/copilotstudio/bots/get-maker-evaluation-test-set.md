@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Bots - Get Maker Evaluation Test Set - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotstudio/bots/get-maker-evaluation-test-set
-uid: api.powerplatform.com.power-platform.copilotstudio.bots.getmakerevaluationtestset
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get Maker Evaluation Test Set by ID. Get a specific test set for maker evaluation of a bot. '
-locale: en-us
-document_id: bb0a94ee-ce4a-6def-3097-5b06c8011774
-document_version_independent_id: d90437ea-6166-4d16-337d-94f4f63beabc
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/copilotstudio/Bots/Get-Maker-Evaluation-Test-Set.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/copilotstudio/bots/get-maker-evaluation-test-set
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/copilotstudio/Bots/Get-Maker-Evaluation-Test-Set.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotstudio/bots/get-maker-evaluation-test-set
 platformId: c8f84df2-1adc-a539-fda9-e5e954dca7fb
 ---
 

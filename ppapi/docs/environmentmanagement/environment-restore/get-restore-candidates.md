@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Environment Restore - Get Restore Candidates - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-restore/get-restore-candidates
-uid: api.powerplatform.com.power-platform.environmentmanagement.environmentrestore.getrestorecandidates
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Gets the list of restore candidates for the specified environment. Gets the list of restore candidates when restore from the specified environment. '
-locale: en-us
-document_id: 02c7a6c8-64e7-3cd0-0dd6-c5054feef58b
-document_version_independent_id: cb14a651-660d-cf59-5ffd-1f43f338bda0
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Environment-Restore/Get-Restore-Candidates.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/environmentmanagement/environment-restore/get-restore-candidates
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/environmentmanagement/Environment-Restore/Get-Restore-Candidates.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-restore/get-restore-candidates
 platformId: 0a509442-6b1c-4b66-92ad-93ba204a1ab7
 ---
 

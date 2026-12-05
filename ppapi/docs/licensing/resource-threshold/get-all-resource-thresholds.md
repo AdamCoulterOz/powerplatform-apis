@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Resource Threshold - Get All Resource Thresholds - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/resource-threshold/get-all-resource-thresholds
-uid: api.powerplatform.com.power-platform.licensing.resourcethreshold.getallresourcethresholds
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get all resource thresholds for the specified entitlement. '
-locale: en-us
-document_id: 5aee106e-5f49-698f-6ae2-33e76604ee90
-document_version_independent_id: ecd408ec-c401-293b-6826-00778b2c2004
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Resource-Threshold/Get-All-Resource-Thresholds.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/resource-threshold/get-all-resource-thresholds
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Resource-Threshold/Get-All-Resource-Thresholds.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/resource-threshold/get-all-resource-thresholds
 platformId: 6d93e097-b274-c4d8-f2a0-967df719dcf5
 ---
 

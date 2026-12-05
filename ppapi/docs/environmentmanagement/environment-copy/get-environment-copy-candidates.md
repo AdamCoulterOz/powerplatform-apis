@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Environment Copy - Get Environment Copy Candidates - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-copy/get-environment-copy-candidates
-uid: api.powerplatform.com.power-platform.environmentmanagement.environmentcopy.getenvironmentcopycandidates
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Gets the list of environments that can be copied as the target environment. '
-locale: en-us
-document_id: 9a58ae60-0c8c-a9c0-22f6-1da9982dd4cb
-document_version_independent_id: 11d6ea95-e9cc-d6b3-07b2-96f2c1ac2f3b
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Environment-Copy/Get-Environment-Copy-Candidates.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/environmentmanagement/environment-copy/get-environment-copy-candidates
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/environmentmanagement/Environment-Copy/Get-Environment-Copy-Candidates.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-copy/get-environment-copy-candidates
 platformId: 4801c53d-35d7-fcab-8bab-b584745d62d4
 ---
 

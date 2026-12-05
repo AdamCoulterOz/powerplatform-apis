@@ -1,7 +1,38 @@
 ---
+layout: Reference
 title: Finance And Operations Versions - Apply Fin Ops Version - REST API (Power Platform API) | Microsoft Learn
-description: 'Apply a Finance and Operations version. Applies the specified Finance and Operations application version to an environment as a long-running operation. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/dynamics/finance-and-operations-versions/apply-fin-ops-version
+uid: api.powerplatform.com.power-platform.dynamics.financeandoperationsversions.applyfinopsversion
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Apply a Finance and Operations version. Applies the specified Finance and Operations application version to an environment as a long-running operation. '
+locale: en-us
+document_id: b9d4c617-cf16-8c05-2819-154e25551fc6
+document_version_independent_id: 5c480a9c-c1bc-743c-6544-4fe89c7e4327
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/dynamics/Finance-And-Operations-Versions/Apply-Fin-Ops-Version.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/dynamics/finance-and-operations-versions/apply-fin-ops-version
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/dynamics/Finance-And-Operations-Versions/Apply-Fin-Ops-Version.yml
 platformId: 67e09e5e-525f-25f3-67a0-7c559f21f9af
 ---
 

@@ -1,38 +1,7 @@
 ---
-layout: Reference
 title: Allocation - Get Allocations Availability V2 - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/allocation/get-allocations-availability-v2
-uid: api.powerplatform.com.power-platform.licensing.allocation.getallocationsavailabilityv2
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get the entitlements available to be allocated for the scope. '
-locale: en-us
-document_id: 1b84daab-08ff-9c84-5563-e929cd773eda
-document_version_independent_id: 9cdd4fe0-25cd-eb20-1c79-57a70ab23773
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Allocation/Get-Allocations-Availability-V2.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/allocation/get-allocations-availability-v2
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Allocation/Get-Allocations-Availability-V2.yml
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/allocation/get-allocations-availability-v2
 platformId: 956942d9-ce14-01d5-9469-3f315508b035
 ---
 

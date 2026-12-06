@@ -1,44 +1,7 @@
 ---
-layout: Reference
 title: Environment Backup - Get Environment Backups - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-backup/get-environment-backups
-uid: api.powerplatform.com.power-platform.environmentmanagement.environmentbackup.getenvironmentbackups
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Gets the list of backups for the specified environment. Gets the backups for the specified environment. '
-locale: en-us
-document_id: d24ebf1f-eb90-72d6-de06-59cf83328dff
-document_version_independent_id: 52f9b7ef-8e82-0942-0e5f-84e66b70dfcd
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Environment-Backup/Get-Environment-Backups.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/environmentmanagement/environment-backup/get-environment-backups
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/environmentmanagement/Environment-Backup/Get-Environment-Backups.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environment-backup/get-environment-backups
 platformId: eb53706b-45f1-0cd2-9fd6-35d1d2ed2c8d
 ---
 

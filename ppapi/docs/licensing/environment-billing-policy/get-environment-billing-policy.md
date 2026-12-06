@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Environment Billing Policy - Get Environment Billing Policy - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/environment-billing-policy/get-environment-billing-policy
-uid: api.powerplatform.com.power-platform.licensing.environmentbillingpolicy.getenvironmentbillingpolicy
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get the linked billing policy details for an environment. '
-locale: en-us
-document_id: 44f90323-6c89-f535-c904-48fa95f34e1f
-document_version_independent_id: 6b5e864e-d2ee-6582-4c26-d563570fd0fd
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/licensing/Environment-Billing-Policy/Get-Environment-Billing-Policy.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/licensing/environment-billing-policy/get-environment-billing-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/licensing/Environment-Billing-Policy/Get-Environment-Billing-Policy.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/licensing/environment-billing-policy/get-environment-billing-policy
 platformId: c2d5fc27-cb15-d97c-9e86-3ea9a3496dc9
 ---
 

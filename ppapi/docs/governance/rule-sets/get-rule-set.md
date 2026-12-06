@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Rule Sets - Get Rule Set - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-sets/get-rule-set
-uid: api.powerplatform.com.power-platform.governance.rulesets.getruleset
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Learn more about Power Platform API service - Get Rule Set for Environment Group. Returns the Rule Set for the given environment group. '
-locale: en-us
-document_id: 9cd25118-a486-c733-ff79-6bb9f9435868
-document_version_independent_id: e943dafa-f608-eb55-7849-beaeed5a8467
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/governance/Rule-Sets/Get-Rule-Set.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/governance/rule-sets/get-rule-set
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/governance/Rule-Sets/Get-Rule-Set.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-sets/get-rule-set
 platformId: 7def5ea9-abc2-6617-e5d3-6948068b528a
 ---
 

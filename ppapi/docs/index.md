@@ -1,46 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Power Platform API reference - Power Platform API | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: reference
-ms.devlang: http
-ms.date: 2026-07-10T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: Unified REST API for all administrative capabilities in Microsoft Power Platform.
-ms.reviewer: phecke
-locale: en-us
-document_id: a2ea6fc6-9284-85b0-1fd8-b87bec2af957
-document_version_independent_id: 826319d8-49ae-b1a6-0ba2-42ea935fd34a
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/index.md
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: conceptual
-toc_rel: ../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-word_count: 546
-asset_id: api/power-platform/index
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: index.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/
 platformId: 77b33148-01c3-b9b5-fdf1-e53103ff1300
 ---
 
-# Microsoft Power Platform API reference - Power Platform API | Microsoft Learn
+# Microsoft Power Platform API reference - Power Platform API
 
 The Power Platform API enables you to access Power Platform services and resources. You access these services and resources using a RESTful web API that is described in this reference.
 

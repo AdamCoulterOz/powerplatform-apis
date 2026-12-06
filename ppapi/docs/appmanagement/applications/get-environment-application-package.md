@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Applications - Get Environment Application Package - REST API (Power Platform API) | Microsoft Learn
-description: 'Get the list of application packages that are available for installation. Lists available app packages for a target environment with OData filtering. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/appmanagement/applications/get-environment-application-package
+uid: api.powerplatform.com.power-platform.appmanagement.applications.getenvironmentapplicationpackage
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Get the list of application packages that are available for installation. Lists available app packages for a target environment with OData filtering. '
+locale: en-us
+document_id: a26a0d31-3a85-a0db-7e3a-323e6d9a9551
+document_version_independent_id: e15c5be9-5a0a-8291-cad5-255c0c26a112
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/appmanagement/Applications/Get-Environment-Application-Package.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/appmanagement/applications/get-environment-application-package
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/appmanagement/Applications/Get-Environment-Application-Package.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: 959235d6-47ef-19e7-299a-c64a2a7efb36
 ---
 

@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Apps - Get AdminApp - REST API (Power Platform API) | Microsoft Learn
-description: 'Learn more about Power Platform API service - Get app as administrator. Returns a PowerApp. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerapps/apps/get-admin-app
+uid: api.powerplatform.com.power-platform.powerapps.apps.get-adminapp
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Learn more about Power Platform API service - Get app as administrator. Returns a PowerApp. '
+locale: en-us
+document_id: 45afc077-a65f-ad60-572d-bfbfabb8ffce
+document_version_independent_id: 93a6f575-400d-c0ab-d8db-57600e72b360
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerapps/Apps/Get-Admin-App.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/powerapps/apps/get-admin-app
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/powerapps/Apps/Get-Admin-App.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: 0b6f3a15-20c4-c5e8-4fb8-1cabcee4b4e6
 ---
 

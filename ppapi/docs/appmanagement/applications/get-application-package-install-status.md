@@ -1,42 +1,7 @@
 ---
-layout: Reference
 title: Applications - Get Application Package Install Status - REST API (Power Platform API) | Microsoft Learn
-canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/appmanagement/applications/get-application-package-install-status
-uid: api.powerplatform.com.power-platform.appmanagement.applications.getapplicationpackageinstallstatus
-uhfHeaderId: MSDocsHeader-PowerPlatform
-enable_rest_try_it: false
-rest_product: powerplatform-rest
-breadcrumb_path: ~/breadcrumb/toc.yml
-author: laneswenka
-ms.author: laswenka
-ms.topic: generated-reference
-ms.devlang: rest-api
-ms.date: 2023-06-13T00:00:00.0000000Z
-ms.service: power-platform
-ms.subservice: developer
-feedback_system: None
 description: 'Get the polling status for a previously triggered installation. Gets install progress for an operation by its operation ID. '
-locale: en-us
-document_id: f48a8b34-e046-8bb5-d545-1c76df4f4afa
-document_version_independent_id: 0089cc56-387e-3311-ff76-029d50c88b66
-original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/appmanagement/Applications/Get-Application-Package-Install-Status.yml
-site_name: Docs
-depot_name: MSDN.powerplatform-rest
-page_type: rest
-page_kind: operation
-toc_rel: ../../../toc.json
-feedback_product_url: ''
-feedback_help_link_type: ''
-feedback_help_link_url: ''
-asset_id: api/power-platform/appmanagement/applications/get-application-package-install-status
-moniker_range_name: 
-monikers: []
-item_type: Content
-source_path: docs-ref-autogen/power-platform/appmanagement/Applications/Get-Application-Package-Install-Status.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/appmanagement/applications/get-application-package-install-status
 platformId: 8867a102-3279-69c6-ea7a-033d2c699f6e
 ---
 

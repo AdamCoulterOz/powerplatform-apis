@@ -1,11 +1,52 @@
 ---
+layout: Conceptual
 title: Programmability and extensibility - What's new or changed - Power Platform | Microsoft Learn
-description: Learn about the latest changes and new capabilities for the Power Platform API and admin SDKs.
 canonicalUrl: https://learn.microsoft.com/en-us/power-platform/admin/programmability-whats-new-changed
+breadcrumb_path: /power-platform/breadcrumb/toc.json
+feedback_system: Standard
+feedback_product_url: https://powerusers.microsoft.com/
+recommendations: true
+uhfHeaderId: MSDocsHeader-PowerPlatform
+ms.service: power-platform
+ms.subservice: admin
+search.app:
+- administration-docs
+description: Learn about the latest changes and new capabilities for the Power Platform API and admin SDKs.
+author: laneswenka
+ms.reviewer: ellenwehrle
+ms.component: pa-admin
+ms.topic: overview
+ms.date: 2026-11-11T00:00:00.0000000Z
+ms.author: laswenka
+search.audienceType:
+- admin
+locale: en-us
+document_id: bca0eba6-1501-8362-b345-aecf2195a57b
+document_version_independent_id: bca0eba6-1501-8362-b345-aecf2195a57b
+original_content_git_url: https://github.com/MicrosoftDocs/power-platform-pr/blob/live/power-platform/admin/programmability-whats-new-changed.md
+site_name: Docs
+depot_name: MSDN.power-platform
+page_type: conceptual
+toc_rel: toc.json
+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.power-platform/{branchName}{pdfName}
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+word_count: 2530
+asset_id: admin/programmability-whats-new-changed
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: power-platform/admin/programmability-whats-new-changed.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
 platformId: 51f6c119-154a-6d16-47ef-2a1b8b694c0c
 ---
 
-# Programmability and extensibility - What's new or changed - Power Platform
+# Programmability and extensibility - What's new or changed - Power Platform | Microsoft Learn
 
 Learn about the latest changes and new capabilities for Power Platform APIs and admin SDKs.
 

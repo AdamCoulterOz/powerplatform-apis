@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Bots - Get Maker Evaluation Test Run - REST API (Power Platform API) | Microsoft Learn
-description: 'Get Maker Evaluation Test Run by ID. Get the status and results of a specific maker evaluation test run. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/copilotstudio/bots/get-maker-evaluation-test-run
+uid: api.powerplatform.com.power-platform.copilotstudio.bots.getmakerevaluationtestrun
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Get Maker Evaluation Test Run by ID. Get the status and results of a specific maker evaluation test run. '
+locale: en-us
+document_id: 9218fb0c-00fc-f3ee-1327-6e825d8b799e
+document_version_independent_id: aa878208-1984-d473-b108-10df8f7ce547
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/copilotstudio/Bots/Get-Maker-Evaluation-Test-Run.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/copilotstudio/bots/get-maker-evaluation-test-run
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/copilotstudio/Bots/Get-Maker-Evaluation-Test-Run.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: e4cf9701-6ea1-deac-5417-033170f8d120
 ---
 

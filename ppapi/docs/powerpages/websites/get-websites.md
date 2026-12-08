@@ -1,7 +1,44 @@
 ---
+layout: Reference
 title: Websites - Get Websites - REST API (Power Platform API) | Microsoft Learn
-description: 'Learn more about Power Platform API service - List Power Pages websites. Get a list of all the websites in your environment. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/powerpages/websites/get-websites
+uid: api.powerplatform.com.power-platform.powerpages.websites.getwebsites
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Learn more about Power Platform API service - List Power Pages websites. Get a list of all the websites in your environment. '
+locale: en-us
+document_id: 37c8ca2f-c8a7-48e2-3255-d2324fa72a95
+document_version_independent_id: 9e3375b3-084c-c340-f41a-41de193f2ad8
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/powerpages/Websites/Get-Websites.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/powerpages/websites/get-websites
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/powerpages/Websites/Get-Websites.yml
+cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c2975bf6-bf61-46d5-8621-bc6aec151623
+- https://authoring-docs-microsoft.poolparty.biz/devrel/c1641ec8-45f4-44f8-96be-791a543c4e4e
+spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/93eba64c-cee2-4c90-a45b-c5546aae2cb8
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f2433524-1328-496f-9385-a27d967008a9
 platformId: c80d36de-ca5a-b7d5-aef6-97264679c214
 ---
 

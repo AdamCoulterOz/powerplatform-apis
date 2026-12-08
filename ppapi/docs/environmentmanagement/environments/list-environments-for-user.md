@@ -1,7 +1,46 @@
 ---
+layout: Reference
 title: Environments - List Environments For User - REST API (Power Platform API) | Microsoft Learn
-description: 'Retrieve a list of environments (preview). Returns a list of environments available for the authenticated user. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/environmentmanagement/environments/list-environments-for-user
+uid: api.powerplatform.com.power-platform.environmentmanagement.environments.listenvironmentsforuser
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Retrieve a list of environments (preview). Returns a list of environments available for the authenticated user. '
+locale: en-us
+document_id: e120efc4-8f65-f0d8-b225-61b67b1789d2
+document_version_independent_id: 33cd25be-6c11-f4a7-dcf7-463e7c71a39a
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/environmentmanagement/Environments/List-Environments-For-User.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/environmentmanagement/environments/list-environments-for-user
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/environmentmanagement/Environments/List-Environments-For-User.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
+- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
 platformId: 54a7fad1-c47d-6fb6-343b-fc4d263681b9
 ---
 

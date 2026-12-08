@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Rule Based Policies - List Rule Assignments - REST API (Power Platform API) | Microsoft Learn
-description: 'Learn more about Power Platform API service - List rule-based policy assignments. Lists rule assignments for a tenant with rule set details. '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/governance/rule-based-policies/list-rule-assignments
+uid: api.powerplatform.com.power-platform.governance.rulebasedpolicies.listruleassignments
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Learn more about Power Platform API service - List rule-based policy assignments. Lists rule assignments for a tenant with rule set details. '
+locale: en-us
+document_id: 26b3c950-d1dc-bfa1-c63e-759dc799f1c6
+document_version_independent_id: 523ae3ac-d989-e9dd-7216-c65acf748cb8
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/governance/Rule-Based-Policies/List-Rule-Assignments.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/governance/rule-based-policies/list-rule-assignments
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/governance/Rule-Based-Policies/List-Rule-Assignments.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: ebc73106-bcfd-6a06-66cd-af3471ca2b46
 ---
 

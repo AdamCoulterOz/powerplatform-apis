@@ -1,7 +1,42 @@
 ---
+layout: Reference
 title: Recommendations - Execute Recommendation Action - REST API (Power Platform API) | Microsoft Learn
-description: 'Learn more about Power Platform API service - Execute recommendation action. Execute a recommended action on a set of recommendation resource(s). '
 canonicalUrl: https://learn.microsoft.com/en-us/rest/api/power-platform/analytics/recommendations/execute-recommendation-action
+uid: api.powerplatform.com.power-platform.analytics.recommendations.executerecommendationaction
+uhfHeaderId: MSDocsHeader-PowerPlatform
+enable_rest_try_it: false
+rest_product: powerplatform-rest
+breadcrumb_path: ~/breadcrumb/toc.yml
+author: laneswenka
+ms.author: laswenka
+ms.topic: generated-reference
+ms.devlang: rest-api
+ms.date: 2023-06-13T00:00:00.0000000Z
+ms.service: power-platform
+ms.subservice: developer
+feedback_system: None
+description: 'Learn more about Power Platform API service - Execute recommendation action. Execute a recommended action on a set of recommendation resource(s). '
+locale: en-us
+document_id: 4b3df111-6108-9f07-79e3-c65ac51f2791
+document_version_independent_id: 70a4aeb5-079d-f850-d0c5-b23b46f7f912
+original_content_git_url: https://github.com/MicrosoftDocs/powerplatform-rest/blob/live/docs-ref-autogen/power-platform/analytics/Recommendations/Execute-Recommendation-Action.yml
+site_name: Docs
+depot_name: MSDN.powerplatform-rest
+page_type: rest
+page_kind: operation
+toc_rel: ../../../toc.json
+feedback_product_url: ''
+feedback_help_link_type: ''
+feedback_help_link_url: ''
+asset_id: api/power-platform/analytics/recommendations/execute-recommendation-action
+moniker_range_name: 
+monikers: []
+item_type: Content
+source_path: docs-ref-autogen/power-platform/analytics/Recommendations/Execute-Recommendation-Action.yml
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
 platformId: 802da273-486b-9998-44b7-0558fae22907
 ---
 
